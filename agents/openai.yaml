@@ -1,0 +1,6 @@
+interface:
+  display_name: "科研论文四遍精读"
+  short_description: "速览、图表实验、逐段公式与创新启发"
+  default_prompt: "请使用 paper-reader 阅读我提供的论文。先做第一遍速览；若我指定其他模式，则按指定模式进行。"
+policy:
+  allow_implicit_invocation: true
